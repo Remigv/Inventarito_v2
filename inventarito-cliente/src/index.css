@@ -1,0 +1,15 @@
+/* Contenido para: inventarito-cliente/src/index.css */
+
+/* 1. Definir el color de fondo para el Modo Claro */
+body {
+  /* Este es un "verde veronés" muy claro y profesional
+     (Puedes cambiar este hexadecimal #e1f0da por el que más te guste) */
+  background-color: #e1f0da !important;
+}
+
+/* 2. Definir el color de fondo para el Modo Oscuro */
+/* Cuando el <html> tenga el atributo [data-bs-theme="dark"]... */
+[data-bs-theme="dark"] body {
+  /* Usará un gris muy oscuro, no el verde */
+  background-color: var(--bs-dark-bg-subtle) !important;
+}

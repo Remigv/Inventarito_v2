@@ -1,0 +1,69 @@
+/* Contenido COMPLETO para: inventarito-cliente/src/pages/DashboardPage.css */
+
+/* --- El Nuevo "Cuadrito" KPI (estilo "small-box") --- */
+.small-box {
+  border-radius: 0.5rem; /* Bordes redondeados */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); /* Sombra suave */
+  display: block;
+  position: relative;
+  overflow: hidden; /* Mantiene el icono de fondo contenido */
+  color: white !important; /* ¡IMPORTANTE! El texto siempre será blanco */
+  text-decoration: none;
+  margin-bottom: 20px;
+}
+
+/* --- Contenido Interno (Número y Texto) --- */
+.small-box .inner {
+  padding: 20px;
+}
+
+.small-box .inner h3 {
+  font-size: 2.8rem; /* Número grande */
+  font-weight: 700;
+  margin: 0 0 10px 0;
+  padding: 0;
+  white-space: nowrap;
+}
+
+.small-box .inner p {
+  font-size: 1rem; /* Texto (ej. "Solicitudes Pendientes") */
+  margin: 0;
+}
+
+/* --- El Icono de Fondo (La magia) --- */
+.small-box .icon-bg {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 70px; /* Tamaño del icono grande */
+  color: rgba(0, 0, 0, 0.15); /* Color oscuro semi-transparente */
+  transition: all 0.3s ease-in-out;
+}
+
+/* --- El Pie de Página ("Ver más...") --- */
+.small-box-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 0;
+  color: rgba(255, 255, 255, 0.8); /* Texto del enlace */
+  background-color: rgba(0, 0, 0, 0.1); /* Fondo del enlace (más oscuro) */
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+
+/* --- Efectos Hover (Animaciones) --- */
+.small-box:hover {
+  color: white;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1); /* Sombra más grande */
+}
+
+.small-box:hover .icon-bg {
+  transform: scale(1.1) rotate(-5deg); /* El icono se agranda y gira */
+  opacity: 0.3;
+}
+
+.small-box:hover .small-box-footer {
+  background-color: rgba(0, 0, 0, 0.2);
+  color: white;
+}
